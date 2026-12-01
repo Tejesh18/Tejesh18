@@ -17,8 +17,9 @@
 
 On a small team at Auerbach Grayson working directly with the CTO, building for the firm's research analysts and leadership:
 
-- **RAG over three decades of institutional research**: chunking, embeddings in pgvector, retrieval for analyst Q&A
-- **An LLM meeting-intelligence app for analysts and leadership**, kept cheap and reliable in production with spend caps, retry limits, caching and a fallback model
+- **Morning Brief**, a tool I pitched and built for the trading desk: every daily standup becomes a summary, tracked action items and a linked wiki of people and companies. It grew from a prototype I demoed to leadership into a tool that runs every day.
+- **Hybrid retrieval** (TF-IDF + bge-small) over ~9,200 transcript chunks, with LLM-answered search over the full archive
+- **Kept LLM costs under control in production**: after ~$45 in two days, every call goes through one gateway with a hard daily cap, Claude → Groq fallback, and retries that never overwrite a good result
 - **Research ingestion for the client portal** from partner sites with logins, JavaScript viewers and zip bundles
 
 🔨 **Building on the side:** *Readout*, which checks biotech trial-result press releases against what the trial actually registered on ClinicalTrials.gov.
@@ -79,7 +80,7 @@ Checks your Amazon order history against every U.S. product recall since 2016, e
   <img src="https://skillicons.dev/icons?i=py,rust,ts,nextjs,nestjs,postgres,aws,terraform,githubactions&perline=9" alt="Python, Rust, TypeScript, Next.js, NestJS, PostgreSQL, AWS, Terraform, GitHub Actions"/>
 </p>
 
-Plus: RAG & vector search (pgvector, HNSW) · Claude and Groq APIs · scikit-learn · evaluation design
+Plus: RAG, embeddings & vector search (HNSW) · Claude and Groq APIs · scikit-learn · evaluation design
 
 ---
 
