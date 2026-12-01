@@ -15,13 +15,11 @@
 
 ### 🏢 Right now
 
-On a small team at Auerbach Grayson working directly with the CTO, building for the firm's research analysts and leadership:
+**AI Engineer at Auerbach Grayson.** I'm part of the small team, working directly with the CTO, building the firm's new platform: one product connecting institutional investors with research, analysts and events from partner brokers in **about 120 countries**, replacing eight legacy systems.
 
-- **Morning Brief**, a tool I pitched and built for the trading desk: every daily standup becomes a summary, tracked action items and a linked wiki of people and companies. It grew from a prototype I demoed to leadership into a tool that runs every day.
-- **Hybrid retrieval** (TF-IDF + bge-small) over ~9,200 transcript chunks, with LLM-answered search over the full archive
-- **Kept LLM costs under control in production**: after ~$45 in two days, every call goes through one gateway with a hard daily cap, Claude → Groq fallback, and retries that never overwrite a good result
-- **The client research platform** (Next.js, NestJS, PostgreSQL), where institutional investors find research, analysts and covered companies from partner brokers in 120+ markets, request meetings and register for events. I built auth & role-based access, org and user management, onboarding imports, and events.
-- **The research pipeline console**, as its largest contributor: automatic ingestion of partner research from sites with logins, JavaScript viewers and zip bundles, and intake rules that separate real reports from noise
+- **The platform** (Next.js, NestJS, PostgreSQL): clients find research, analysts and companies, request meetings and register for events; partners onboard their analysts and publish. I built auth & role-based access, org and user management, onboarding imports, and events.
+- **Research pipeline:** largest contributor to the console that brings partner research in, from sites with logins, JavaScript viewers and zip bundles, with intake rules that separate real reports from noise.
+- **Morning Brief:** an AI tool I pitched and built for the trading desk. Daily standups become summaries, tracked action items and a linked wiki, with hybrid retrieval (TF-IDF + bge-small) over ~9,200 transcript chunks and a hard daily LLM spend cap with Claude → Groq fallback. It went from a prototype I demoed to leadership to a tool that runs every day.
 
 🔨 **Building on the side:** *Readout*, which checks biotech trial-result press releases against what the trial actually registered on ClinicalTrials.gov.
 
