@@ -15,10 +15,10 @@
 
 ### 🏢 Right now
 
-On a small team at Auerbach Grayson working directly with the CTO:
+On a small team at Auerbach Grayson working directly with the CTO, building for the firm's research analysts and leadership:
 
 - **RAG over three decades of institutional research**: chunking, embeddings in pgvector, retrieval for analyst Q&A
-- **An LLM meeting-intelligence app used across the firm**, kept cheap and reliable in production with spend caps, retry limits, caching and a fallback model
+- **An LLM meeting-intelligence app for analysts and leadership**, kept cheap and reliable in production with spend caps, retry limits, caching and a fallback model
 - **Research ingestion for the client portal** from partner sites with logins, JavaScript viewers and zip bundles
 
 🔨 **Building on the side:** *Readout*, which checks biotech trial-result press releases against what the trial actually registered on ClinicalTrials.gov.
