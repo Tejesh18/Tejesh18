@@ -15,7 +15,7 @@
 
 ### 🏢 Right now
 
-**AI Engineer at Auerbach Grayson.** I'm part of the small team, working directly with the CTO, building the firm's new platform: one product connecting institutional investors with research, analysts and events from partner brokers in **about 120 countries**, replacing eight legacy systems.
+**AI Engineer at Auerbach Grayson.** I'm part of the small team, working directly with the CTO, building the firm's new platform: one product connecting institutional investors with research on thousands of companies, analysts and events from exclusive local partner brokers in **over 120 markets**, replacing eight legacy systems.
 
 - **The platform** (Next.js, NestJS, PostgreSQL): clients find research, analysts and companies, request meetings and register for events; partners onboard their analysts and publish. I built auth & role-based access, org and user management, onboarding imports, and events.
 - **Research pipeline:** largest contributor to the console that brings partner research in, from sites with logins, JavaScript viewers and zip bundles, with intake rules that separate real reports from noise.
