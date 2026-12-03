@@ -63,6 +63,8 @@ Checks your Amazon order history against every U.S. product recall since 2016, e
 </tr>
 </table>
 
+🏆 **[What's On RVA](https://github.com/Tejesh18/Whats-on-RVA)** · [live ↗](https://whats-on-rva2.vercel.app/): **category award, Hack for RVA 2026** ("A City That Tells Its Stories"). Richmond's arts and culture events in one place, with filters, neighborhood stories, a map and an AI assistant. Built with a team of three VCU grad students.
+
 **[wiki-search](https://github.com/Tejesh18/wiki-search)**: a Wikipedia search engine built from scratch in Rust. BM25 that matches Anserini on NQ, block-max MaxScore for 3x faster queries, and a hand-written HNSW vector index:
 
 | HNSW, ef=64 | recall@10 | p50 latency |
